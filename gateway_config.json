@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "default_permission_mode": "manual",
+  "logging": {
+    "enabled": true,
+    "include_content": true,
+    "redact_secrets": true,
+    "max_content_chars": 50000
+  },
+  "timeouts_seconds": {
+    "codex": 900,
+    "claude": 600,
+    "agy": 300
+  },
+  "full_access": {
+    "require_confirmation": true
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+# Private runtime data: transcripts, sessions and audit records
+.gateway/
+conversation.jsonl
+conversation.md
+MEMORY.md
+.env
+.env.*
